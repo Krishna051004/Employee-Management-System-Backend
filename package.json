@@ -1,0 +1,33 @@
+{
+  "name": "ems_backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "NODE_ENV=production node src/server.js",
+    "dev": "NODE_ENV=development nodemon --watch src --exec \"node src/server.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@headlessui/react": "^2.2.9",
+    "@heroicons/react": "^2.2.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "framer-motion": "^12.23.24",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.555.0",
+    "mongoose": "^9.0.0",
+    "react-hot-toast": "^2.6.0",
+    "recharts": "^3.5.0"
+  },
+  "devDependencies": {
+    "joi": "^18.0.2",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.11"
+  }
+}
